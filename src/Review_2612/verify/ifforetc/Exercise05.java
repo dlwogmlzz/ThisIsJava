@@ -1,4 +1,4 @@
-package Review_2612.verify;
+package Review_2612.verify.ifforetc;
 
 /* 중첩 for문을 이용해서 방정식 【4x + 5y = 60】의 모든 해를 구해서 (x, y) 형태로 출력해라, 단 x와 y는 10이하의 자연수이다.*/
 public class Exercise05 {
